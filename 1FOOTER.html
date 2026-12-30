@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Footer Trường Đại học Tây Bắc</title>
+    <!-- Nhúng thư viện icon Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end; /* Đẩy footer xuống cuối trang */
+        }
+
+        /* Khung chính của chân trang */
+        .site-footer {
+            background-color: #ffffff;
+            border-top: 6px solid #2db8c5; /* Đường viền xanh ngọc dày ở trên */
+            color: #333;
+            font-size: 13.5px;
+            width: 100%;
+        }
+
+        /* Phần thông tin liên hệ chính - căn chỉnh tỷ lệ giống ảnh 2 */
+        .footer-top {
+            width: 100%;
+            padding: 12px 35px;
+            display: flex;
+            flex-wrap: nowrap;
+            align-items: flex-start;
+        }
+
+        .footer-col {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        /* Chia tỷ lệ 3 cột trên màn hình lớn */
+        .footer-col:nth-child(1) {
+            width: 50%;
+        }
+        .footer-col:nth-child(2) {
+            width: 26%;
+        }
+        .footer-col:nth-child(3) {
+            width: 24%;
+        }
+
+        .footer-item {
+            display: flex;
+            align-items: flex-start; /* Căn icon thẳng hàng với dòng chữ đầu tiên */
+            gap: 10px;
+        }
+
+        /* Kiểu dáng cho các icon tròn màu xanh */
+        .icon-circle {
+            width: 22px;
+            height: 22px;
+            background-color: #0098da;
+            color: #ffffff;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            flex-shrink: 0;
+        }
+
+        /* Căn chỉnh nhãn (Website, Địa chỉ, Điện thoại...) */
+        .footer-label {
+            font-weight: bold;
+            min-width: 75px;
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .arrow {
+            color: #005b8f;
+            font-weight: bold;
+            margin-right: 4px;
+        }
+
+        /* Màu sắc cho liên kết và số điện thoại */
+        .footer-item a {
+            color: #2b6cb0;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .footer-item a:hover {
+            text-decoration: underline;
+        }
+
+        .phone-text {
+            color: #8b3a2b;
+            font-weight: bold;
+        }
+
+        .fax-text {
+            color: #9e5b24;
+            font-weight: bold;
+        }
+
+        /* Phần bản quyền / Đơn vị phát triển ở dưới cùng */
+        .footer-bottom {
+            border-top: 1px solid #e0e0e0;
+            padding: 8px 15px;
+            text-align: center;
+            font-size: 12px;
+            color: #444;
+            background-color: #fff;
+        }
+
+        /* Giữ các cụm thông tin nằm cùng 1 dòng trên máy tính */
+        .bottom-item {
+            display: inline-block;
+        }
+
+        .footer-bottom .company-name {
+            color: #003d79;
+            font-weight: bold;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 13px;
+        }
+
+        .footer-bottom .icon-small {
+            color: #666;
+            margin: 0 3px 0 10px;
+        }
+
+        .footer-bottom .hotline {
+            color: #e60000;
+            font-weight: bold;
+        }
+
+        /* =========================================================
+           GIAO DIỆN KHI THU NHỎ (GIỐNG HỆT HÌNH ẢNH THỨ HAI)
+           ========================================================= */
+        @media (max-width: 900px) {
+            .footer-top {
+                flex-direction: column;
+                padding: 12px 15px;
+                gap: 6px;
+            }
+            .footer-col:nth-child(1),
+            .footer-col:nth-child(2),
+            .footer-col:nth-child(3) {
+                width: 100%;
+            }
+
+            /* Ẩn dấu » khi thu nhỏ */
+            .arrow {
+                display: none;
+            }
+
+            /* Gạch chân link website giống ảnh 2 */
+            .footer-item .website-link {
+                text-decoration: underline;
+            }
+
+            /* Tách từng phần ở dưới cùng xuống dòng riêng và căn giữa */
+            .footer-bottom {
+                line-height: 1.9;
+                padding: 8px 10px;
+            }
+            .footer-bottom .bottom-item {
+                display: block;
+                text-align: center;
+            }
+            .footer-bottom .icon-small {
+                margin-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Nội dung chính của website nằm ở trên này -->
+
+    <footer class="site-footer">
+        <!-- Hàng trên: Thông tin liên hệ -->
+        <div class="footer-top">
+            <!-- Cột 1 -->
+            <div class="footer-col">
+                <div class="footer-item">
+                    <span class="icon-circle"><i class="fa-solid fa-globe"></i></span>
+                    <span class="footer-label">Website</span>
+                    <span class="arrow">&raquo;</span>
+                    <a class="website-link" href="https://www.utb.edu.vn/" target="_blank">https://www.utb.edu.vn/</a>
+                </div>
+                <div class="footer-item">
+                    <span class="icon-circle"><i class="fa-solid fa-location-dot"></i></span>
+                    <span class="footer-label">Địa chỉ</span>
+                    <span class="arrow">&raquo;</span>
+                    <span>Đường Đặng Thai Mai, phường Quyết Tâm, TP. Sơn La, tỉnh Sơn La.</span>
+                </div>
+            </div>
+
+            <!-- Cột 2 -->
+            <div class="footer-col">
+                <div class="footer-item">
+                    <span class="icon-circle"><i class="fa-solid fa-phone"></i></span>
+                    <span class="footer-label">Điện thoại</span>
+                    <span class="arrow">&raquo;</span>
+                    <span class="phone-text">(+84) 212.3.751.700</span>
+                </div>
+                <div class="footer-item">
+                    <span class="icon-circle"><i class="fa-solid fa-envelope"></i></span>
+                    <span class="footer-label">Email</span>
+                    <span class="arrow">&raquo;</span>
+                    <a href="mailto:contact@utb.edu.vn">contact@utb.edu.vn</a>
+                </div>
+            </div>
+
+            <!-- Cột 3 -->
+            <div class="footer-col">
+                <div class="footer-item">
+                    <span class="icon-circle"><i class="fa-solid fa-fax"></i></span>
+                    <span class="footer-label">Fax</span>
+                    <span class="arrow">&raquo;</span>
+                    <span class="fax-text">0212.3.751.701</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hàng dưới: Đơn vị phát triển -->
+        <div class="footer-bottom">
+            <span class="bottom-item">
+                Đơn vị phát triển: 
+                <span class="company-name">CÔNG TY CỔ PHẦN GIẢI PHÁP GIÁO DỤC - Y TẾ NAM VIỆT</span>
+            </span>
+            <span class="bottom-item">
+                <i class="fa-solid fa-earth-americas icon-small"></i> 262 Nguyễn Huy Tưởng, Thanh Xuân Trung, Thanh Xuân, Hà Nội
+            </span>
+            <span class="bottom-item">
+                <i class="fa-solid fa-phone icon-small"></i> <span class="hotline">0432 065 065</span>
+            </span>
+            <span class="bottom-item">
+                <i class="fa-solid fa-fax icon-small"></i> Fax: 0432 020 066
+            </span>
+        </div>
+    </footer>
+
+</body>
+</html>
